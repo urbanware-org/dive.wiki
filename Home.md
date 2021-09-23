@@ -1,4 +1,4 @@
-# *Dive* <img src="https://github.com/urbanware-org/dive/blob/master/dive.png" alt="Dive logo" height="48px" width="48px" align="right"/>
+# *Dive* <img src="https://raw.githubusercontent.com/urbanware-org/dive/main/dive.png" alt="Dive logo" height="48px" width="48px" align="right"/>
 
 **Table of contents**
 * [Components](#components)
@@ -63,7 +63,7 @@ The following tools are supported:
 
 ## End of life
 
-<img src="https://github.com/urbanware-org/hello_world/raw/master/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" height="96px" width="96px" align="left">On April 2018 the project has officially been **discontinued**.
+<img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" height="96px" width="96px" align="left">On April 2018 the project has officially been **discontinued**.
 
 The main reason for this decision was the fact that today, compact discs have been largely replaced by flash media and external hard disk drives with quite some space, so *Dive* has lost the most of its importance.
 
