@@ -4,7 +4,7 @@
 * [Components](#components)
 * [Content files](#content-files)
 * [_Deep Dive_ feature](#deep-dive-feature)
-* [End of life](#end-of-life)
+* [End-of-life](#end-of-life)
 * [Useless facts](#useless-facts)
 
 ----
@@ -61,7 +61,7 @@ The following tools are supported:
 
 [Top](#)
 
-## End of life
+## End-of-life
 
 <img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" height="96px" width="96px" align="left">On April 2018 the project was officially **discontinued**.
 
